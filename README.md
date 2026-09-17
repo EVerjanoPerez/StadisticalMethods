@@ -1,0 +1,2 @@
+# StadisticalMethods
+Metodos estadisticos UMA 
